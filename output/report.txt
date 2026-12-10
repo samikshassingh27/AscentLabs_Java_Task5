@@ -1,0 +1,40 @@
+_______________________
+| STUDENT REPORT CARD |
+_______________________
+
+Student Name : Samiksha
+Total Marks  : 475.00 / 500
+Percentage   : 95.00%
+Grade        : A+
+______________________________________________________
+
+Student Name : Virat
+Total Marks  : 425.00 / 500
+Percentage   : 85.00%
+Grade        : A
+______________________________________________________
+
+Student Name : Yash
+Total Marks  : 381.00 / 500
+Percentage   : 76.20%
+Grade        : B
+______________________________________________________
+
+Student Name : Gopali
+Total Marks  : 325.00 / 500
+Percentage   : 65.00%
+Grade        : C
+______________________________________________________
+
+Student Name : Gautami
+Total Marks  : 185.00 / 500
+Percentage   : 37.00%
+Grade        : F
+______________________________________________________
+
+_____________ CLASS SUMMARY _____________
+Class Average : 71.64%
+Class Topper  : Samiksha
+Topper Percentage : 95.00%
+Total Students: 5
+__________________________________________
