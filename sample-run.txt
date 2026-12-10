@@ -1,0 +1,19 @@
+_________________________
+| REPORT CARD GENERATOR |
+_________________________
+
+Reading student records...
+
+Successfully read: Samiksha
+Successfully read: Virat
+Successfully read: Yash
+Successfully read: Gopali
+Successfully read: Gautami
+Invalid marks at line 6: InvalidStudent,90,abc,80,70,85
+
+Generating report...
+
+Report generated successfully!
+Output file: output/report.txt
+
+Thank you for using Report Card Generator!
